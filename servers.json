@@ -1,0 +1,6 @@
+[
+  {"name": "2M", "cat": "مغربية", "url": "https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/smil:2m.smil/playlist.m3u8"},
+  {"name": "Arryadia", "cat": "رياضة", "url": "https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/smil:arryadia.smil/playlist.m3u8"},
+  {"name": "الجزيرة", "cat": "أخبار", "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8"},
+  {"name": "beIN SPORTS 1", "cat": "رياضة", "url": "https://example.com/bein1.m3u8"}
+]

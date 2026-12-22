@@ -3,10 +3,10 @@
     "name": "Morocco 1",
     "flag": "🇲🇦",
     "protocol": "V2Ray • VLESS",
-    "address": "1.1.1.1",
+    "address": "104.18.41.41",
     "port": 443,
     "ping": 28,
-    "link": "vless://uuid@1.1.1.1:443?encryption=none&security=tls#Morocco-1"
+    "link": "vless://I_Love_🇵🇸_SSHMax_1a9e9e6@us1.104.18.41.41:443?encryption=none&security=tls&sni=us1.v2less.site&type=ws&host=us1.v2less.site&path=%2Fvless#sshmax-hfgjfd3-ws"
   },
   {
     "name": "Germany 1",

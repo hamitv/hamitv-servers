@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Morocco 1",
+    "flag": "🇲🇦",
+    "protocol": "V2Ray • VLESS",
+    "address": "1.1.1.1",
+    "port": 443,
+    "ping": 28,
+    "link": "vless://uuid@1.1.1.1:443?encryption=none&security=tls#Morocco-1"
+  },
+  {
+    "name": "Germany 1",
+    "flag": "🇩🇪",
+    "protocol": "V2Ray • Trojan",
+    "address": "2.2.2.2",
+    "port": 443,
+    "ping": 64,
+    "link": "trojan://pass@2.2.2.2:443?security=tls#Germany-1"
+  },
+  {
+    "name": "France 1",
+    "flag": "🇫🇷",
+    "protocol": "V2Ray • VLESS",
+    "address": "3.3.3.3",
+    "port": 443,
+    "ping": 82,
+    "link": "vless://uuid@3.3.3.3:443?encryption=none&security=tls#France-1"
+  }
+]

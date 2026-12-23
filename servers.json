@@ -1,29 +1,142 @@
 [
-  {"name": "2M", "cat": "مغربية", "url": "https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/smil:2m.smil/playlist.m3u8"},
-  {"name": "Arryadia", "cat": "رياضة", "url": "https://cdn.klowdtv.net/803B48A/n1.klowdtv.net/live1/smil:arryadia.smil/playlist.m3u8"},
-  {"name": "الجزيرة", "cat": "أخبار", "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8"},
-
-  {"name": "beIN SPORTS 1", "cat": "beIN SPORTS", "url": "https://shd-amg-fast.edgenextcdn.net:443/tx011/1080p-d/index.m3u8"},
-  {"name": "beIN SPORTS 2", "cat": "beIN SPORTS", "url": "https://cdn.live.easybroadcast.io/abr_corp/73_aloula_w1dqfwm/corp/73_aloula_w1dqfwm_480p/chunks.m3u8?token=mY9e3oz6opd3jKrhDq9o1FyEPDY9Z-2CBSX3BxXwVac&token_path=%2Fabr_corp%2F73_aloula_w1dqfwm&expires=1797975698"},
-  {"name": "beIN SPORTS 3", "cat": "beIN SPORTS", "url": "https://example.com/bein3.m3u8"},
-  {"name": "beIN SPORTS 4", "cat": "beIN SPORTS", "url": "https://example.com/bein4.m3u8"},
-  {"name": "beIN SPORTS 5", "cat": "beIN SPORTS", "url": "https://example.com/bein5.m3u8"},
-  {"name": "beIN SPORTS 6", "cat": "beIN SPORTS", "url": "https://example.com/bein6.m3u8"},
-  {"name": "beIN SPORTS 7", "cat": "beIN SPORTS", "url": "https://example.com/bein7.m3u8"},
-  {"name": "beIN SPORTS 8", "cat": "beIN SPORTS", "url": "https://example.com/bein8.m3u8"},
-  {"name": "beIN SPORTS 9", "cat": "beIN SPORTS", "url": "https://example.com/bein9.m3u8"},
-  {"name": "beIN SPORTS 10", "cat": "beIN SPORTS", "url": "https://example.com/bein10.m3u8"},
-  {"name": "beIN SPORTS Premium 1", "cat": "beIN SPORTS", "url": "https://example.com/bein-premium1.m3u8"},
-  {"name": "beIN SPORTS Premium 2", "cat": "beIN SPORTS", "url": "https://example.com/bein-premium2.m3u8"},
-  {"name": "beIN SPORTS Premium 3", "cat": "beIN SPORTS", "url": "https://example.com/bein-premium3.m3u8"},
-  {"name": "beIN SPORTS AFC", "cat": "beIN SPORTS", "url": "https://example.com/bein-afc.m3u8"},
-  {"name": "beIN SPORTS AFC 1", "cat": "beIN SPORTS", "url": "https://example.com/bein-afc1.m3u8"},
-  {"name": "beIN SPORTS AFC 2", "cat": "beIN SPORTS", "url": "https://example.com/bein-afc2.m3u8"},
-  {"name": "beIN SPORTS AFC 3", "cat": "beIN SPORTS", "url": "https://example.com/bein-afc3.m3u8"},
-  {"name": "beIN SPORTS MAX 1", "cat": "beIN SPORTS", "url": "https://example.com/bein-max1.m3u8"},
-  {"name": "beIN SPORTS MAX 2", "cat": "beIN SPORTS", "url": "https://example.com/bein-max2.m3u8"},
-  {"name": "beIN SPORTS MAX 3", "cat": "beIN SPORTS", "url": "https://example.com/bein-max3.m3u8"},
-  {"name": "beIN SPORTS MAX 4", "cat": "beIN SPORTS", "url": "https://example.com/bein-max4.m3u8"},
-  {"name": "beIN SPORTS NEWS", "cat": "beIN SPORTS", "url": "https://example.com/bein-news.m3u8"},
-  {"name": "beIN SPORTS NBA", "cat": "beIN SPORTS", "url": "https://example.com/bein-nba.m3u8"}
+  {
+    "name": "beIN SPORTS 1",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-1.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 1
+  },
+  {
+    "name": "beIN SPORTS 2",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-2.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 2
+  },
+  {
+    "name": "beIN SPORTS 3",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-3.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 3
+  },
+  {
+    "name": "beIN SPORTS 4",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-4.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 4
+  },
+  {
+    "name": "beIN SPORTS 5",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-5.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 5
+  },
+  {
+    "name": "beIN SPORTS 6",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-6.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 6
+  },
+  {
+    "name": "beIN SPORTS 7",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-7.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 7
+  },
+  {
+    "name": "beIN SPORTS 8",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-8.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 8
+  },
+  {
+    "name": "beIN SPORTS 9",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-9.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 9
+  },
+  {
+    "name": "beIN SPORTS 10",
+    "cat": "beIN SPORTS",
+    "url": "https://PUT-YOUR-LINK-HERE-10.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
+    "order": 10
+  },
+  {
+    "name": "2M",
+    "cat": "مغربية",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9f/2M_TV_logo.png",
+    "order": 1
+  },
+  {
+    "name": "الأولى",
+    "cat": "مغربية",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Al_Aoula_logo.png",
+    "order": 2
+  },
+  {
+    "name": "الرياضية",
+    "cat": "مغربية",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Arryadia_logo.png",
+    "order": 3
+  },
+  {
+    "name": "Medi1 TV",
+    "cat": "مغربية",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Medi1_TV_logo.png",
+    "order": 4
+  },
+  {
+    "name": "الجزيرة",
+    "cat": "أخبار",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Al_Jazeera_Logo.png",
+    "order": 1
+  },
+  {
+    "name": "العربية",
+    "cat": "أخبار",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Al_Arabiya_logo.png",
+    "order": 2
+  },
+  {
+    "name": "MBC 2",
+    "cat": "أفلام",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6e/MBC_2_logo.png",
+    "order": 1
+  },
+  {
+    "name": "MBC Action",
+    "cat": "أفلام",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0e/MBC_Action_logo.png",
+    "order": 2
+  },
+  {
+    "name": "MBC 3",
+    "cat": "أطفال",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0d/MBC3_logo.png",
+    "order": 1
+  },
+  {
+    "name": "Spacetoon",
+    "cat": "أطفال",
+    "url": "https://PUT-YOUR-LINK-HERE.m3u8",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Spacetoon_logo.png",
+    "order": 2
+  }
 ]

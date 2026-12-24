@@ -1,10 +1,12 @@
-{
-  "blocked": false,
+"blocked": false,
   "maintenance": false,
   "force_update": false,
   "show_message": false,
   "message": "مرحبا بيكم في Hami TV!",
   "message_title": "إعلان 📢",
   "blocked_users": [],
-  "vip_users": []
+  "vip_users": [],
+  "app_version": 2,
+  "force_app_update": false,
+  "update_url": "https://PUT-APK-LINK-HERE"
 }

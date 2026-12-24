@@ -1,4 +1,5 @@
-"blocked": false,
+{
+  "blocked": false,
   "maintenance": false,
   "force_update": false,
   "show_message": false,

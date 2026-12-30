@@ -1,15 +1,15 @@
 [
   {
-    "name": "moves",
+    "name": "moves 1",
     "cat": "moves",
     "url": "https://shd-amg-fast.edgenextcdn.net:443/tx011/252p-d/index.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
     "order": 1
   },
   {
-    "name": "beIN SPORTS 2",
-    "cat": "beIN SPORTS",
-    "url": "https://PUT-YOUR-LINK-HERE-2.m3u8",
+    "name": "movies 2",
+    "cat": "movies",
+    "url": "https://shd-amg-fast.edgenextcdn.net:443/tx012/288p-d/index.m3u8.m3u8",
     "logo": "https://upload.wikimedia.org/wikipedia/commons/9/92/BeIN_Sports_Logo.png",
     "order": 2
   },
